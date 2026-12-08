@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Pliki robocze agentów (skill sprawdz-przed-oddaniem traktuje je jako śmieci)
+chunks/
+steps/
+
+# Sekrety i pliki lokalne
+.env
+.env.*
+
+# System i edytory
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
