@@ -4,9 +4,9 @@
 
 **Aplikacja · model · poziom rozumowania: Claude Code - Opus 5.5 - Medium** 
 
-**Końcowy raport:** [exercise-summary.json](https://github.com/ADIK-318/MSI/blob/claude/project-thread-2udr5z/lab1/project/results/exercise-summary.json) 
+**Końcowy raport:** [exercise-summary.json](https://github.com/ADIK-318/MSI/blob/main/lab1/project/results/exercise-summary.json) 
 
-**Zapisy sesji:** [sesje/](https://github.com/ADIK-318/MSI/tree/claude/project-thread-2udr5z/lab1/sesje)
+**Zapisy sesji:** [sesje/](https://github.com/ADIK-318/MSI/tree/main/lab1/sesje)
 
 ---
 
