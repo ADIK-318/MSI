@@ -4,9 +4,9 @@
 
 **Aplikacja · model · poziom rozumowania: Claude Code - Opus 5.5 - Medium** 
 
-**Końcowy raport:** [exercise-summary.json](...) <!-- TODO: uzupełnić po ustaleniu, gdzie plik będzie w repozytorium -->
+**Końcowy raport:** [exercise-summary.json](https://github.com/ADIK-318/MSI/blob/claude/project-thread-2udr5z/lab1/project/results/exercise-summary.json) 
 
-**Zapisy sesji:** [sesje/](sesje/)
+**Zapisy sesji:** [sesje/](https://github.com/ADIK-318/MSI/tree/claude/project-thread-2udr5z/lab1/sesje)
 
 ---
 
@@ -42,7 +42,7 @@
 > Wskaż wejście, polecenie, narzędzie, środowisko wykonania i wynik procesu.  
 Dodaj link do końcowego raportu i wyjaśnij jego liczebności.
 
-**Odpowiedź:
+**Odpowiedź:**
 | Element | Wartość |
 |---|---|
 | Wejście | `data/exercise.csv` |
@@ -80,7 +80,7 @@ Wybrany wyżej fragment opisuje etap sprawdzania oraz zliczania jedynie poprawny
 
 >**Zmieniony przypadek:**
 Teraz mam osobny plik CSV z trzema wiadomościami. Pole text jest poprawne i niepuste:  
-(czas uruchomienia skryput jest identyczny co lista operacji, ponieważ zadałem agentowi do zrobienie 2/3 na raz.)
+(czas uruchomienia skrypt jest identyczny co lista operacji, ponieważ zadałem agentowi do zrobienia 2/3 na raz.)
 
 | Rekord | message_id | label |
 |---|---|---|
@@ -101,7 +101,8 @@ Pytania i przewidywania:
 Wartość label dokładnie sprawdza czy 'Spam' jest równy 'spam'. W naszym przypadku będzie to fałszem.
 
 Pliki z których korzystałem:
-
+- lab1/project/describe_data.py
+- zmieniony przez agenta przypadek (czysto teoretyczny, nie zawarty w żadnym kodzie)
 
 
 ---
@@ -126,7 +127,7 @@ Pliki z których korzystałem:
   - zapisuje raport w tymczasowym katalogu
   -  sprawdza, czy kod wyjścia to 0,
   - sprawdza czy raport powstał i jest poprawnym plikiem JSON,
-  - dprawdza czy input_file wskazuje na messages.csv i czy liczby to dokładnie 3 / 2 / 1,
+  - sprawdza czy input_file wskazuje na messages.csv i czy liczby to dokładnie 3 / 2 / 1,
   - na koniec usuwa katalog tymczasowy,
   - oczekiwane liczby są wpisane w teście na stałe, a nie liczone przez testowany program.
 - Czego test **nie** sprawdza:
@@ -177,5 +178,5 @@ Kod i testy są nienaruszone. W danych zmieniłem tylko etykietę exercise-001 (
 - [x] Odpowiedzi na 5 pytań własnymi słowami
 - [x] Bezpośredni link do końcowego `exercise-summary.json`
 - [x] Uruchomiony skill `sprawdz-przed-oddaniem` (pytania, odpowiedzi i feedback w transkrypcji)
-- [ ] Pełne eksporty wszystkich sesji w `sesje/`, nazwy wskazują kolejność
-- [ ] Push do repozytorium (folder `lab1/`)
+- [x] Pełne eksporty wszystkich sesji w `sesje/`, nazwy wskazują kolejność
+- [x] Push do repozytorium (folder `lab1/`)
